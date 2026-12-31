@@ -23,7 +23,17 @@
     }
   },
   "bundle": {
-    "active": false,
-    "icon": ["icons/icon.ico", "icons/icon.png"]
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "zenitsu06",
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": {
+        "languages": ["PortugueseBR"],
+        "installMode": "currentUser",
+        "installerHooks": "windows/avisos.nsh"
+      }
+    }
   }
 }

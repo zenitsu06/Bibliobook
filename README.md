@@ -4,6 +4,13 @@ Organizador de livros digitais para Windows, como uma estante pessoal de Kindle.
 
 ![Tela principal do BiblioBook](docs/screenshot.png)
 
+## Baixar
+
+1. Na página de [Releases](https://github.com/zenitsu06/Bibliobook/releases), baixe o arquivo `BiblioBook_0.1.0_x64-setup.exe`.
+2. Execute o instalador. Se o Windows SmartScreen aparecer, clique em "Mais informações → Executar assim mesmo".
+
+> **Não é preciso instalar nada antes.** Baixe o instalador na página de [Releases](https://github.com/zenitsu06/Bibliobook/releases) e execute-o. O app já vem pronto; se faltar no computador o Microsoft WebView2 (já incluso no Windows 11), o instalador avisa e o baixa automaticamente (é necessário internet nesse momento).
+
 ## A ideia
 
 A ideia nasceu de um problema pessoal meu, tenho alguns livros salvos em pastas no meu computador e as vezes me perdia para encontra-los, então pensei "Porque não fazer uma estante de livros virtual?" assim nasceu esse app, com ele fica tudo mais organizado visualmente e fácil de fazer buscas pelos livros.
@@ -28,7 +35,7 @@ npm install
 npm run dev
 ```
 
-`npm run build` gera o executável em `src-tauri/target/release/bibliobook.exe` (sem instalador).
+`npm run build` gera o executável em `src-tauri/target/release/bibliobook.exe` e o instalador em `src-tauri/target/release/bundle/nsis/BiblioBook_0.1.0_x64-setup.exe`.
 
 Testes: `cargo test` dentro de `src-tauri`.
 
