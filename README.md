@@ -44,17 +44,6 @@ Testes: `cargo test` dentro de `src-tauri`.
 
 O app não copia os livros: guarda o caminho de cada um. Se um arquivo for movido, importe-o de novo para atualizar o caminho.
 
-## Como funciona a classificação
-
-1. São lidos o título, o nome do arquivo, o assunto, as palavras-chave e o começo do texto (15 páginas no PDF, 60.000 caracteres no DOCX).
-2. Se houver ficha catalográfica com código CDD (ex.: `CDD 869.3`), ele define o gênero.
-3. Senão, cada gênero soma pontos pelos termos do dicionário `src-tauri/categorias.json`. Termos no título, no nome do arquivo e nos metadados valem mais.
-4. Se nenhum gênero se destacar, o livro fica como "Não classificado" e pode ser classificado à mão.
-
-Para ajustar o dicionário, edite `categorias.json` e compile de novo.
-
-Quando o classificador muda de versão, o app revê uma única vez, ao abrir, os livros já importados que estão como "Não classificado". Os gêneros escolhidos à mão são mantidos.
-
 ## Limites
 
 - PDF escaneado (só imagem) não é lido (sem OCR).
