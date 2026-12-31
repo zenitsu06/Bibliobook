@@ -6,9 +6,7 @@ Organizador de livros digitais para Windows, como uma estante pessoal de Kindle.
 
 ## A ideia
 
-Quem tem muitos livros digitais costuma acumulá-los em pastas espalhadas pelo computador, difíceis de encontrar e de organizar.
-
-O BiblioBook resolve isso de forma leve, com uma estante única para todos os seus arquivos. Ele é feito com Rust e Tauri, e tudo fica guardado no próprio computador.
+A ideia nasceu de um problema pessoal meu, tenho alguns livros salvos em pastas no meu computador e as vezes me perdia para encontra-los, então pensei "Porque não fazer uma estante de livros virtual?" assim nasceu esse app, com ele fica tudo mais organizado visualmente e fácil de fazer buscas pelos livros.
 
 ## Principais recursos
 
@@ -17,7 +15,6 @@ O BiblioBook resolve isso de forma leve, com uma estante única para todos os se
 - Filtros manuais e filtros personalizados.
 - Leitor embutido que retoma na mesma página.
 - Acesso rápido ao último livro aberto.
-- Busca.
 
 ## Como rodar
 
