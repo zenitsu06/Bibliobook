@@ -8,6 +8,9 @@ Organizador de livros digitais para Windows, como uma estante pessoal de Kindle.
 
 A ideia nasceu de um problema pessoal meu, tenho alguns livros salvos em pastas no meu computador e as vezes me perdia para encontra-los, então pensei "Porque não fazer uma estante de livros virtual?" assim nasceu esse app, com ele fica tudo mais organizado visualmente e fácil de fazer buscas pelos livros.
 
+## OBSERVAÇÃO
+Esse app ele não cria pastas, ele serve para organizar livros que já estão salvos em pastas do usuário, o app salva o caminho da pasta com os livros e os organiza visualmente no aplicativo
+
 ## Principais recursos
 
 - Importar um arquivo ou uma pasta inteira (com subpastas).
