@@ -7,9 +7,10 @@ Organizador de livros digitais para Windows, como uma estante pessoal de Kindle.
 ## Baixar
 
 1. Na página de [Releases](https://github.com/zenitsu06/Bibliobook/releases), baixe o arquivo `BiblioBook_0.1.0_x64-setup.exe`.
-2. Execute o instalador. Se o Windows SmartScreen aparecer, clique em "Mais informações → Executar assim mesmo".
+2. Execute o instalador. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
+3. Abra o BiblioBook pelo menu Iniciar.
 
-> **Não é preciso instalar nada antes.** Baixe o instalador na página de [Releases](https://github.com/zenitsu06/Bibliobook/releases) e execute-o. O app já vem pronto; se faltar no computador o Microsoft WebView2 (já incluso no Windows 11), o instalador avisa e o baixa automaticamente (é necessário internet nesse momento).
+**Não é preciso instalar nada antes.** O app já vem pronto. Se o computador não tiver o Microsoft WebView2 (o Windows 11 já vem com ele), o instalador avisa e faz o download automaticamente. Nesse caso, é preciso ter internet.
 
 ## A ideia
 
