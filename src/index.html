@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>BiblioBook</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="leitor.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>BiblioBook</h1>
+      <div id="caixa-busca">
+        <input id="busca" type="search" placeholder="Buscar por título ou autor" />
+        <button id="lupa" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="conteudo">
+      <nav>
+        <button id="adicionar-arquivos">Adicionar arquivos</button>
+        <button id="adicionar-pasta">Adicionar pasta</button>
+        <button id="abrir-filtros">Filtros</button>
+        <div id="ultimo-aberto"></div>
+      </nav>
+      <main>
+        <div id="vazio" hidden>
+          <h2>Sua estante está vazia</h2>
+          <p>Use "Adicionar arquivos" ou "Adicionar pasta" para importar livros em PDF ou DOCX.</p>
+          <p>O gênero é escolhido automaticamente.</p>
+        </div>
+        <p id="sem-resultado" hidden>Nenhum livro encontrado.</p>
+        <div id="estante"></div>
+      </main>
+    </div>
+
+    <dialog id="filtros" class="janela">
+      <div class="janela-conteudo">
+        <div class="janela-topo">
+          <input id="busca-filtro" type="search" placeholder="Pesquisar filtro" />
+        </div>
+        <div id="generos" class="pilulas"></div>
+        <p id="sem-filtro" hidden>Nenhum filtro encontrado</p>
+      </div>
+    </dialog>
+
+    <dialog id="escolher-genero" class="janela">
+      <div class="janela-conteudo">
+        <div id="capa-escolhida"></div>
+        <div id="pagina-genero">
+          <h2>Adicionar filtros</h2>
+          <h3>Filtros existentes</h3>
+          <div id="opcoes-genero" class="pilulas"></div>
+          <button id="confirmar-genero" type="button">Confirmar</button>
+          <h3 class="titulo-novo">Adicionar novo filtro</h3>
+          <form id="novo-filtro">
+            <input id="nome-filtro" maxlength="40" placeholder="Nome do filtro" aria-label="Nome do filtro" />
+            <button>Criar e adicionar</button>
+          </form>
+          <p id="erro-genero" role="alert"></p>
+        </div>
+      </div>
+    </dialog>
+
+    <section id="leitor" hidden>
+      <div id="barra-leitor">
+        <button id="voltar">← Voltar</button>
+        <strong id="titulo-leitor"></strong>
+        <span id="posicao-leitor"></span>
+      </div>
+      <div id="area-leitor" tabindex="-1"></div>
+    </section>
+
+    <footer>
+      <div id="status"></div>
+      <ul id="falhas"></ul>
+    </footer>
+  </body>
+</html>

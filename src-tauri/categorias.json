@@ -1,0 +1,146 @@
+[
+  {
+    "nome": "Programação e Tecnologia",
+    "cdd": ["004", "005", "006"],
+    "palavras": {
+      "algoritmo": 3, "algoritmos": 3,
+      "linguagem de programacao": 4, "linguagens de programacao": 4,
+      "compilador": 4, "compiladores": 4,
+      "banco de dados": 3, "bancos de dados": 3,
+      "engenharia de software": 4, "desenvolvedor": 2, "desenvolvedores": 2,
+      "codigo": 1, "codigos": 1,
+      "programming language": 4, "programming languages": 4,
+      "algorithm": 3, "algorithms": 3,
+      "software engineering": 4, "developer": 2, "developers": 2,
+      "javascript": 3, "python": 3, "programming": 3,
+      "programacao": 3, "software": 2,
+      "refatoracao": 4, "codigo limpo": 4, "codigo legado": 4,
+      "clean code": 4, "software craftsman": 4
+    }
+  },
+  {
+    "nome": "Psicologia e Desenvolvimento Pessoal",
+    "cdd": ["150", "155", "158"],
+    "palavras": {
+      "psicologia": 4, "psicologias": 4, "psicologico": 2, "psicologica": 2,
+      "ansiedade": 3, "emocao": 3, "emocoes": 3,
+      "terapia": 3, "terapias": 3, "autoestima": 3,
+      "autoajuda": 4, "motivacao": 3, "motivacoes": 3,
+      "habito": 2, "habitos": 2, "comportamento": 2, "comportamentos": 2,
+      "psychology": 4, "psychotherapy": 4, "therapy": 3,
+      "self-help": 4, "mindfulness": 3, "emotional intelligence": 4,
+      "personal development": 4, "cognitive": 2, "motivation": 3
+    }
+  },
+  {
+    "nome": "Religião e Espiritualidade",
+    "cdd": ["2"],
+    "palavras": {
+      "biblia": 4, "biblias": 4, "religiao": 4, "religioes": 4,
+      "espiritualidade": 4, "espiritual": 3, "espirituais": 3,
+      "oracao": 3, "oracoes": 3, "igreja": 3, "igrejas": 3,
+      "cristianismo": 4, "cristaos": 3, "deus": 2, "deuses": 2, "fe": 2,
+      "bible": 4, "religion": 4, "religions": 4, "spirituality": 4,
+      "prayer": 3, "prayers": 3, "christianity": 4, "church": 3, "churches": 3
+    }
+  },
+  {
+    "nome": "Filosofia",
+    "cdd": ["1"],
+    "palavras": {
+      "filosofia": 4, "filosofias": 4, "filosofo": 4, "filosofos": 4,
+      "etica": 3, "eticas": 3, "metafisica": 4, "metafisicas": 4,
+      "epistemologia": 4, "epistemologias": 4, "logica": 3, "logicas": 3,
+      "existencialismo": 4, "existencialismos": 4, "ontologia": 3, "ontologias": 3,
+      "philosophy": 4, "philosophies": 4, "philosopher": 4, "philosophers": 4,
+      "ethics": 3, "metaphysics": 4, "epistemology": 4, "logic": 3, "existentialism": 4
+    }
+  },
+  {
+    "nome": "Negócios e Economia",
+    "cdd": ["33", "65"],
+    "palavras": {
+      "economia": 4, "economias": 4, "economico": 2, "economicos": 2,
+      "empresa": 3, "empresas": 3, "negocio": 3, "negocios": 4,
+      "mercado": 3, "mercados": 3, "financas": 3, "financeiro": 3, "financeiros": 3,
+      "investimento": 3, "investimentos": 3, "empreendedor": 3, "empreendedores": 3,
+      "business": 4, "businesses": 4, "economics": 4, "market": 3, "markets": 3,
+      "finance": 3, "investment": 3, "entrepreneur": 3, "entrepreneurs": 3, "marketing": 3
+    }
+  },
+  {
+    "nome": "Direito",
+    "cdd": ["34"],
+    "palavras": {
+      "direito": 4, "direito civil": 4, "direitos civis": 4,
+      "direito penal": 4, "direitos penais": 4,
+      "codigo penal": 4, "codigos penais": 4, "legislacao": 3, "legislacoes": 3,
+      "juridico": 3, "juridicos": 3, "tribunal": 4, "tribunais": 4,
+      "constituicao": 4, "constituicoes": 4, "codigo civil": 4, "processo penal": 4,
+      "jurisprudencia": 4, "jurisprudencias": 4, "advogado": 3, "advogados": 3,
+      "law": 4, "laws": 4, "court": 4, "courts": 4,
+      "constitution": 4, "lawyer": 3, "lawyers": 3
+    }
+  },
+  {
+    "nome": "Matemática",
+    "cdd": ["51"],
+    "palavras": {
+      "matematica": 4, "matematicas": 4, "equacao": 3, "equacoes": 3,
+      "calculo": 4, "calculos": 4, "algebra": 4, "algebras": 3,
+      "geometria": 4, "geometrias": 3, "teorema": 4, "teoremas": 4,
+      "mathematics": 4, "mathematical": 3, "equation": 3, "equations": 3,
+      "calculus": 4, "theorem": 4, "theorems": 4, "geometry": 4,
+      "estatistica": 3
+    }
+  },
+  {
+    "nome": "Ciências",
+    "cdd": ["50", "52", "53", "54", "55", "56", "57", "58", "59"],
+    "palavras": {
+      "ciencia": 3, "ciencias": 3, "cientifico": 3, "cientificos": 2,
+      "biologia": 4, "biologias": 3, "fisica": 4, "fisicas": 3,
+      "quimica": 4, "quimicas": 3, "astronomia": 4, "astronomias": 3,
+      "experimento": 3, "experimentos": 3, "laboratorio": 3, "laboratorios": 3,
+      "physics": 4, "chemistry": 4, "biology": 4, "astronomy": 4,
+      "science": 3, "sciences": 3, "scientific": 3, "experiment": 3, "experiments": 3
+    }
+  },
+  {
+    "nome": "Saúde e Medicina",
+    "cdd": ["61"],
+    "palavras": {
+      "medicina": 4, "medico": 3, "medicos": 3, "saude": 4,
+      "doenca": 3, "doencas": 3, "tratamento": 3, "tratamentos": 3,
+      "sintoma": 3, "sintomas": 3, "hospital": 3, "hospitais": 3,
+      "clinica": 3, "clinicas": 3, "paciente": 3, "pacientes": 3,
+      "medicine": 4, "medical": 3, "disease": 3, "diseases": 3,
+      "health": 3, "patient": 3, "patients": 3, "doctor": 3, "doctors": 3
+    }
+  },
+  {
+    "nome": "História e Geografia",
+    "cdd": ["9"],
+    "palavras": {
+      "guerra": 3, "guerras": 3, "imperio": 4, "imperios": 4,
+      "revolucao": 3, "revolucoes": 3, "seculo": 3, "seculos": 3,
+      "dinastia": 4, "dinastias": 4, "geografia": 4, "geografias": 3,
+      "continente": 3, "continentes": 3, "colonia": 3, "colonias": 3,
+      "war": 3, "wars": 3, "empire": 4, "empires": 4, "geography": 4,
+      "century": 3, "centuries": 3, "medieval": 3, "history": 3, "historical": 2,
+      "historia": 2
+    }
+  },
+  {
+    "nome": "Literatura e Ficção",
+    "cdd": ["8"],
+    "palavras": {
+      "romance": 3, "romances": 3, "poesia": 4, "poesias": 3,
+      "conto": 3, "contos": 3, "novela": 3, "novelas": 3,
+      "poema": 3, "poemas": 3, "personagem": 3, "personagens": 3,
+      "literatura": 4, "literaturas": 3, "literario": 3, "literarios": 2,
+      "fiction": 4, "novel": 4, "novels": 4, "poetry": 4, "poems": 3,
+      "literature": 4, "literary": 3, "characters": 3, "character": 3
+    }
+  }
+]

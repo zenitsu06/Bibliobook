@@ -1,0 +1,545 @@
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #2b2620;
+  background: #faf8f5;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: linear-gradient(in oklab 90deg, #385393 0%, #385393 230px, #E28B39 78%, #E28B39 100%);
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+header input {
+  color: #2b2620;
+  text-shadow: none;
+}
+
+header button {
+  border: none;
+  background: none;
+  color: inherit;
+  font-weight: 600;
+  text-shadow: inherit;
+}
+
+header button:not(:disabled):hover {
+  text-decoration: underline;
+}
+
+header button:focus-visible {
+  outline: 2px solid #fff;
+}
+
+h1 {
+  margin: 0 12px 0 0;
+  font-size: 35px;
+}
+
+button,
+input {
+  font: inherit;
+  padding: 5px 10px;
+  border: 1px solid #cfc8bd;
+  border-radius: 6px;
+  background: #fff;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+/* Busca: um círculo branco com a lupa que cresce para os dois lados até virar uma barra. */
+#caixa-busca {
+  display: flex;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: width 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#caixa-busca:hover,
+#caixa-busca:focus-within,
+#caixa-busca:has(.com-texto) {
+  width: min(360px, 45vw);
+}
+
+#busca {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  padding: 0 16px 0 4px;
+  border: 0;
+  outline: none;
+  background: transparent;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+#caixa-busca:hover #busca,
+#caixa-busca:focus-within #busca,
+#busca.com-texto {
+  opacity: 1;
+}
+
+#lupa {
+  order: -1;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #a9a9b0;
+  text-shadow: none;
+}
+
+#lupa:focus-visible {
+  outline: 2px solid #385393;
+  outline-offset: -3px;
+}
+
+#lupa svg {
+  width: 22px;
+  height: 22px;
+}
+
+#conteudo {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+nav {
+  width: 230px;
+  overflow-y: auto;
+  padding: 10px;
+  background: linear-gradient(in oklab 180deg, #385393 0%, #385393 45%, #E28B39 125%);
+  color: #fff;
+}
+
+nav button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+nav > button {
+  margin-bottom: 6px;
+}
+
+.pilulas button.ativo {
+  background: #385393;
+  border-color: #385393;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+nav button:focus-visible {
+  outline: 2px solid #fff;
+}
+
+#ultimo-aberto h2 {
+  margin: 20px 10px 4px;
+  font-size: 13px;
+}
+
+#ultimo-aberto button {
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+
+#ultimo-aberto .capa {
+  width: 130px;
+}
+
+main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+#vazio {
+  text-align: center;
+  margin-top: 80px;
+}
+
+#estante {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr));
+  gap: 24px 18px;
+}
+
+.livro {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  width: 100%;
+  max-width: 220px;
+  justify-self: center;
+}
+
+.capa {
+  width: 100%;
+  flex-shrink: 0;
+  aspect-ratio: 3 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  overflow: hidden;
+  border-radius: 3px 8px 8px 3px;
+  border-left: 8px solid rgba(0, 0, 0, 0.25);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.autor {
+  min-height: 20px;
+  font-size: 13px;
+  color: #6b6459;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.classificar {
+  font-size: 13px;
+}
+
+.acoes {
+  margin-top: auto;
+  display: flex;
+  gap: 6px;
+}
+
+.acoes button {
+  flex: 1;
+  font-size: 13px;
+}
+
+img.capa {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  padding: 0;
+}
+
+.ausente .capa {
+  opacity: 0.4;
+}
+
+.aviso {
+  font-size: 12px;
+  color: #a33a2a;
+}
+
+#leitor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+#barra-leitor {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  background: linear-gradient(in oklab 90deg, #385393 0%, #385393 230px, #b8651f 78%, #b8651f 100%);
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+#barra-leitor input {
+  color: #2b2620;
+  text-shadow: none;
+}
+
+#titulo-leitor {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#area-leitor {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.pagina {
+  width: min(100%, 900px);
+  margin: 0 auto 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pagina img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#area-leitor p {
+  max-width: 900px;
+  min-height: 1em;
+  margin: 0 auto 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  max-width: min(420px, 90vw);
+  max-height: 40vh;
+  overflow-y: auto;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+footer:not(:has(li)):has(#status:empty) {
+  display: none;
+}
+
+#falhas {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  color: #a33a2a;
+}
+
+/* Janelas de filtros e de escolha de gênero. */
+.janela {
+  width: min(420px, 90vw);
+  max-height: 80vh;
+  padding: 0;
+  border: 0;
+  border-radius: 24px;
+  /* Azul e laranja trocando de lugar devagar. */
+  background: linear-gradient(120deg, #385393, #E28B39, #385393, #E28B39);
+  background-size: 300% 300%;
+  animation: cores-filtros 14s ease-in-out infinite alternate;
+  color: #2b2620;
+  box-shadow: 0 0 0 3px #22335c, 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes cores-filtros {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+.janela[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.janela::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.janela-conteudo {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.janela-topo {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+#busca-filtro {
+  width: 100%;
+  height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 22px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pilulas {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 8px;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.pilulas button {
+  display: flex;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 999px;
+}
+
+#sem-filtro {
+  margin: 0 16px 16px;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Janela "Adicionar filtros": um livro aberto, com a capa à esquerda e a página à direita. */
+#escolher-genero {
+  width: min(720px, 92vw);
+  max-height: 85vh;
+  padding: 0;
+  overflow: hidden;
+}
+
+#escolher-genero .janela-conteudo {
+  flex-direction: row;
+}
+
+#escolher-genero #capa-escolhida {
+  flex: 0 0 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+  padding: 24px;
+}
+
+#escolher-genero .capa {
+  max-height: calc(85vh - 48px);
+  object-fit: contain;
+}
+
+#escolher-genero #pagina-genero {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+  overflow-y: auto;
+  background: #fff;
+}
+
+#escolher-genero h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #22335c;
+}
+
+#escolher-genero h3 {
+  margin: 20px 0 10px;
+  font-size: 14px;
+}
+
+#escolher-genero .titulo-novo {
+  font-size: 20px;
+  color: #22335c;
+}
+
+#escolher-genero #confirmar-genero {
+  align-self: flex-start;
+  margin-top: 12px;
+  padding: 6px 20px;
+  border-radius: 999px;
+  border: 0;
+  background: #385393;
+  color: #fff;
+  font-weight: 600;
+}
+
+#escolher-genero .pilulas {
+  flex: none;
+  padding: 0;
+  overflow: visible;
+}
+
+#escolher-genero .pilulas button {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+#escolher-genero form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#escolher-genero form input,
+#escolher-genero form button {
+  padding: 6px 16px;
+  border-radius: 999px;
+}
+
+#escolher-genero form input {
+  flex: 1 1 140px;
+  min-width: 0;
+}
+
+#escolher-genero #erro-genero {
+  margin: 8px 0 0;
+  color: #a33a2a;
+}
+
+@media (max-width: 480px) {
+  #escolher-genero #capa-escolhida {
+    flex-basis: 32%;
+    padding: 10px;
+  }
+
+  #escolher-genero #pagina-genero {
+    padding: 14px;
+  }
+}
